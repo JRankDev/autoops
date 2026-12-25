@@ -1,8 +1,10 @@
 from fastapi import FastAPI			# the web framework
 from datetime import datetime, timezone		# for timestamps
 import platform, os, psutil			# system info and metrics
+from dotenv import load_dotenv
 
 app = FastAPI(title="AutoOpsMonitor", version="1.0.0")
+load_dotenv()					 # read .env into the environment
 APP_VERSION = os.getenv("APP_VERSION", "1.0.0")  # read a setting, with a default
 
 @app.get("/health")			# when someone requests GET /health...
