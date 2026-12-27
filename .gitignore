@@ -4,3 +4,4 @@ secrets.txt
 .venv/
 __pycache__/
 *.log
+*.csv
